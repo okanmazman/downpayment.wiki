@@ -1,0 +1,3 @@
+* By benefiting the spring boot framework’s abilities,developed RESTControllers are going to be used as web services for mobile platforms i.e.Android.
+* The all base development phase has been accomplished to achieve this goal. Secondly the project will be deployed to a remote cloud or host server like heroku.com. Having the agility of changing database systems to other database architecture or not creating a database centric software architecture is evaluated as a plus.
+* Additionally, adding extra functionalities like logging system, designing a more attractive user interface and executing minor code reviews are being planned.
